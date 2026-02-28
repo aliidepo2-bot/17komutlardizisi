@@ -1,0 +1,2 @@
+# 17komutlardizisi
+komutlardizisikomutlardizisi
